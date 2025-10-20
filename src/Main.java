@@ -5,7 +5,7 @@ public class Main {
 
         System.out.println("AUFGABE 1:");
         int[] grades = {29, 37, 38, 41, 84, 67};
-        int[] failing_grades = Grading.Failing(grades);
+        int[] failing_grades = Grading.FailingGrades(grades);
         System.out.print("Failing Grades:");
         for (int i = 0; i < failing_grades.length; i++) {
             System.out.print(failing_grades[i] + " ");

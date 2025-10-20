@@ -1,5 +1,5 @@
 public class Grading {
-    public static int[] Failing(int[] grades) {
+    public static int[] FailingGrades(int[] grades) {
         int count = 0;
         for(int grade : grades) {
             if(grade < 40) {
@@ -31,7 +31,7 @@ public class Grading {
     public static int[] RoundedGrades(int[] grades) {
         int[] rounded_grades = new int[grades.length];
         int number=0;
-        int next_multiple_of_5=0;
+        int next_multiple_of_5;
         for(int grade : grades) {
             if(grade%10<5){
                 next_multiple_of_5=grade/10*10+5;
